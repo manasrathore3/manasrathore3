@@ -5,9 +5,9 @@
 
 - 🔭 I’m currently working on **DSA in cpp**
 
-- 🌱 I’m currently learning **DSA ,Software Testing etc**
+- 🌱 I’m currently learning **DSA , Software Testing , Computer fundamentals **
 
-- 🤝 I’m looking for help with **Great**
+- 🤝 I’m looking for Full time opportunities **in CS**
 
 - 💬 Ask me about **Software Development and Testing**
 
